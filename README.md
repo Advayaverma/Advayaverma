@@ -26,17 +26,17 @@
   </tr>
   <tr>
     <td width="60%" valign="top">
-      <p><strong>#95 • Data Engineering • Machine Learning • Backend &amp; AI</strong></p>
+      <p><strong>#95 • AI &amp; Machine Learning • Backend &amp; Frontend • Data Engineering</strong></p>
       <p>
-        Final-year CS undergrad at VIT-AP specializing in Data Engineering, ML, and Backend Development — previously AI Engineering Intern at IDM Valley building LLM workflows and RAG pipelines. <em>Speed. I am speed.</em>
+        Final-year CS undergrad at VIT-AP specializing in AI/ML, Backend &amp; Frontend Development, and Data Engineering — previously AI Engineering Intern at IDM Valley building LLM workflows and RAG pipelines. <em>Speed. I am speed.</em>
       </p>
       <p><strong>🔧 In the Pit Crew (Tech Stack):</strong></p>
       <ul>
         <li><code>Python</code> <code>SQL</code> <code>Java</code> <code>C++</code> <code>JavaScript</code></li>
-        <li><code>PySpark</code> <code>Delta Lake</code> <code>ETL / ELT</code> <code>PostgreSQL</code> <code>Supabase</code></li>
-        <li><code>FastAPI</code> <code>REST APIs</code> <code>RAG</code> <code>LLMs</code> <code>FAISS</code></li>
-        <li><code>Scikit-learn</code> <code>Sentence Transformers</code> <code>NLP</code></li>
-        <li><code>React</code> <code>Docker</code> <code>GitHub Actions</code> <code>CI/CD</code></li>
+        <li><code>FastAPI</code> <code>REST APIs</code> <code>PostgreSQL</code> <code>Supabase</code></li>
+        <li><code>RAG</code> <code>LLMs</code> <code>FAISS</code> <code>Scikit-learn</code> <code>Sentence Transformers</code> <code>NLP</code></li>
+        <li><code>React</code> <code>HTML</code> <code>CSS</code> <code>Docker</code> <code>GitHub Actions</code> <code>CI/CD</code></li>
+        <li><code>PySpark</code> <code>Delta Lake</code> <code>ETL / ELT</code></li>
       </ul>
       <p><strong>📡 Pit Radio (Reach Me):</strong></p>
       <ul>
