@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Radiator Springs Racing Banner" width="100%" />
+  <img src="assets/divider.png" alt="Checkered Flag Divider" width="100%" />
 </p>
 
 <p align="center">
@@ -52,7 +52,3 @@
     </td>
   </tr>
 </table>
-
-<p align="center">
-  <img src="assets/divider.png" alt="Checkered Flag Divider" width="100%" />
-</p>
