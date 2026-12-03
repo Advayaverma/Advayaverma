@@ -48,7 +48,7 @@
       </ul>
     </td>
     <td width="40%" align="center" valign="middle">
-      <img src="assets/side-art.svg" alt="Lightning McQueen Pit Stop" width="100%" />
+      <img src="assets/side-img.jpg" alt="Lightning McQueen Pit Stop" width="100%" />
     </td>
   </tr>
 </table>
