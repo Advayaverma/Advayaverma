@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="60%" stop-color="#141923"/>
+      <stop offset="100%" stop-color="#221319"/>
+    </linearGradient>
+    <linearGradient id="mesa" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2c161b"/>
+      <stop offset="100%" stop-color="#140c10"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a1d24"/>
+      <stop offset="100%" stop-color="#0b0d12"/>
+    </linearGradient>
+    <linearGradient id="carRed" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9e0b22"/>
+      <stop offset="50%" stop-color="#d91636"/>
+      <stop offset="100%" stop-color="#ff2e4c"/>
+    </linearGradient>
+    <linearGradient id="headlight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffb81c" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ffb81c" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Night Sky -->
+  <rect width="1200" height="360" fill="url(#sky)"/>
+
+  <!-- Stars -->
+  <g fill="#ffffff" opacity="0.7">
+    <circle cx="95" cy="48" r="1.4"/>
+    <circle cx="180" cy="82" r="1"/>
+    <circle cx="265" cy="36" r="1.6"/>
+    <circle cx="390" cy="68" r="1.1"/>
+    <circle cx="510" cy="40" r="1.5"/>
+    <circle cx="640" cy="75" r="1"/>
+    <circle cx="775" cy="34" r="1.4"/>
+    <circle cx="880" cy="90" r="1.2"/>
+    <circle cx="1060" cy="45" r="1.5"/>
+    <circle cx="1140" cy="85" r="1.1"/>
+  </g>
+
+  <!-- Crescent Moon -->
+  <g transform="translate(970, 72)">
+    <circle cx="0" cy="0" r="28" fill="#ffe8a3" filter="url(#glow)"/>
+    <circle cx="11" cy="-6" r="25" fill="#11161f"/>
+  </g>
+
+  <!-- Radiator Springs Mesas (Willy's Butte / Ornament Valley) -->
+  <path d="M0 245 L70 245 L105 170 L185 168 L225 225 L310 225 L360 140 L470 138 L525 228 L660 228 L715 175 L810 175 L865 235 L960 235 L1015 155 L1120 155 L1160 230 L1200 230 L1200 265 L0 265 Z" fill="url(#mesa)"/>
+
+  <!-- Distant Route 66 Neon Glow -->
+  <g opacity="0.85" filter="url(#glow)">
+    <rect x="145" y="218" width="44" height="16" rx="3" fill="none" stroke="#00b4d8" stroke-width="1.8"/>
+    <rect x="755" y="220" width="32" height="14" rx="2" fill="none" stroke="#ff3b5c" stroke-width="1.6"/>
+  </g>
+
+  <!-- Desert Highway -->
+  <rect x="0" y="255" width="1200" height="105" fill="url(#road)"/>
+  <line x1="0" y1="255" x2="1200" y2="255" stroke="#3a2328" stroke-width="2"/>
+
+  <!-- Dashed Golden Center Line -->
+  <g stroke="#ffb81c" stroke-width="4" stroke-dasharray="36 28" opacity="0.85">
+    <line x1="0" y1="308" x2="1200" y2="308"/>
+  </g>
+
+  <!-- Speed Lines behind #95 -->
+  <g stroke="#ffb81c" stroke-linecap="round" opacity="0.5">
+    <line x1="120" y1="268" x2="430" y2="268" stroke-width="2"/>
+    <line x1="60" y1="284" x2="400" y2="284" stroke-width="3"/>
+    <line x1="180" y1="298" x2="420" y2="298" stroke-width="1.5"/>
+  </g>
+  <g stroke="#ff2e4c" stroke-linecap="round" opacity="0.45">
+    <line x1="90" y1="276" x2="390" y2="276" stroke-width="2"/>
+    <line x1="210" y1="292" x2="435" y2="292" stroke-width="2"/>
+  </g>
+
+  <!-- Headlight Beam -->
+  <polygon points="735,274 1080,248 1080,316 735,286" fill="url(#headlight)"/>
+
+  <!-- Stylized #95 Race Car Silhouette -->
+  <g transform="translate(430, 218)">
+    <!-- Rear Spoiler -->
+    <path d="M18 32 L5 14 L34 14 L38 30 Z" fill="#c8102e"/>
+    <!-- Main Body -->
+    <path d="M22 60 L18 42 Q26 28 72 24 L118 8 Q170 4 218 22 L288 32 Q312 36 314 54 L310 64 L22 64 Z" fill="url(#carRed)"/>
+    <!-- Windshield -->
+    <path d="M122 14 Q168 10 208 24 L196 32 L116 30 Z" fill="#dce6f2" opacity="0.9"/>
+    <!-- Lightning Bolt Decal -->
+    <polygon points="95,40 165,30 148,42 205,36 135,54 150,43" fill="#ffb81c" filter="url(#glow)"/>
+    <!-- #95 Circle -->
+    <text x="155" y="54" font-family="Impact, Arial Black, sans-serif" font-size="22" fill="#ffffff" font-style="italic">95</text>
+    <!-- Headlight -->
+    <ellipse cx="305" cy="45" rx="6" ry="4" fill="#ffe8a3" filter="url(#glow)"/>
+    <!-- Wheels -->
+    <g>
+      <circle cx="82" cy="64" r="20" fill="#0d0f14" stroke="#2c313c" stroke-width="3"/>
+      <circle cx="82" cy="64" r="10" fill="#c8102e"/>
+      <circle cx="82" cy="64" r="4" fill="#ffb81c"/>
+      <circle cx="248" cy="64" r="20" fill="#0d0f14" stroke="#2c313c" stroke-width="3"/>
+      <circle cx="248" cy="64" r="10" fill="#c8102e"/>
+      <circle cx="248" cy="64" r="4" fill="#ffb81c"/>
+    </g>
+  </g>
+</svg>

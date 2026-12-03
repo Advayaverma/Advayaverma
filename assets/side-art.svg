@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 660" width="500" height="660">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#11151d"/>
+      <stop offset="100%" stop-color="#0a0c10"/>
+    </linearGradient>
+    <linearGradient id="spot" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#ffb81c" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#ffb81c" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffb81c" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe58f"/>
+      <stop offset="50%" stop-color="#ffb81c"/>
+      <stop offset="100%" stop-color="#b87a00"/>
+    </linearGradient>
+    <filter id="glow2">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Garage Backdrop -->
+  <rect width="500" height="660" rx="14" fill="url(#bg)" stroke="#21262d" stroke-width="2"/>
+
+  <!-- Overhead Spotlight Cone -->
+  <polygon points="190,0 310,0 440,560 60,560" fill="url(#spot)"/>
+  <rect x="195" y="0" width="110" height="8" rx="4" fill="#ffe58f" filter="url(#glow2)"/>
+
+  <!-- Garage Wall Grid -->
+  <g stroke="#1b2029" stroke-width="1">
+    <line x1="0" y1="140" x2="500" y2="140"/>
+    <line x1="0" y1="280" x2="500" y2="280"/>
+    <line x1="0" y1="420" x2="500" y2="420"/>
+    <line x1="125" y1="0" x2="125" y2="520"/>
+    <line x1="250" y1="0" x2="250" y2="520"/>
+    <line x1="375" y1="0" x2="375" y2="520"/>
+  </g>
+
+  <!-- Checkered Garage Floor -->
+  <path d="M0 520 L500 520 L500 660 L0 660 Z" fill="#0d1016"/>
+  <g opacity="0.22" fill="#ffffff">
+    <rect x="20" y="535" width="45" height="22"/>
+    <rect x="110" y="535" width="45" height="22"/>
+    <rect x="200" y="535" width="45" height="22"/>
+    <rect x="290" y="535" width="45" height="22"/>
+    <rect x="380" y="535" width="45" height="22"/>
+    <rect x="65" y="562" width="45" height="22"/>
+    <rect x="155" y="562" width="45" height="22"/>
+    <rect x="245" y="562" width="45" height="22"/>
+    <rect x="335" y="562" width="45" height="22"/>
+    <rect x="425" y="562" width="45" height="22"/>
+  </g>
+
+  <!-- Stacked Racing Tires (Left) -->
+  <g transform="translate(40, 425)">
+    <rect x="0" y="65" width="84" height="28" rx="8" fill="#171a21" stroke="#2d333f" stroke-width="2"/>
+    <rect x="4" y="34" width="80" height="28" rx="8" fill="#1b1f27" stroke="#2d333f" stroke-width="2"/>
+    <rect x="8" y="3" width="76" height="28" rx="8" fill="#20252f" stroke="#2d333f" stroke-width="2"/>
+    <line x1="16" y1="17" x2="76" y2="17" stroke="#c8102e" stroke-width="2" opacity="0.6"/>
+  </g>
+
+  <!-- Piston Cup Trophy (Right Pedestal) -->
+  <g transform="translate(365, 360)">
+    <!-- Pedestal -->
+    <rect x="10" y="105" width="70" height="55" rx="4" fill="#1a1f28" stroke="#30363d" stroke-width="2"/>
+    <!-- Trophy Base -->
+    <rect x="25" y="88" width="40" height="17" rx="2" fill="#2b2110" stroke="#ffb81c" stroke-width="1.5"/>
+    <!-- Stem -->
+    <rect x="40" y="64" width="10" height="24" fill="url(#gold)"/>
+    <!-- Cup -->
+    <path d="M22 18 L68 18 L58 64 L32 64 Z" fill="url(#gold)" filter="url(#glow2)"/>
+    <!-- Handles -->
+    <path d="M22 24 C8 24 8 46 28 48" fill="none" stroke="#ffb81c" stroke-width="4"/>
+    <path d="M68 24 C82 24 82 46 62 48" fill="none" stroke="#ffb81c" stroke-width="4"/>
+  </g>
+
+  <!-- Centerpiece #95 Racing Emblem -->
+  <g transform="translate(250, 245)">
+    <circle cx="0" cy="0" r="126" fill="#c8102e" opacity="0.14"/>
+    <circle cx="0" cy="0" r="108" fill="#141820" stroke="#c8102e" stroke-width="6"/>
+    <circle cx="0" cy="0" r="94" fill="none" stroke="#ffb81c" stroke-width="2" stroke-dasharray="10 6"/>
+    <!-- Lightning Bolt -->
+    <polygon points="18,-86 -42,8 -2,8 -24,86 48,-12 6,-12" fill="url(#gold)" filter="url(#glow2)"/>
+    <!-- 95 -->
+    <text x="0" y="28" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="88" fill="#ffffff" stroke="#0d1117" stroke-width="4" font-style="italic">95</text>
+  </g>
+
+  <!-- Bottom Tagline Plate -->
+  <g transform="translate(115, 455)">
+    <rect x="0" y="0" width="270" height="40" rx="6" fill="#161b22" stroke="#c8102e" stroke-width="2"/>
+    <text x="135" y="26" text-anchor="middle" font-family="Consolas, monospace" font-size="16" font-weight="bold" fill="#ffb81c" letter-spacing="2">SPEED. I AM SPEED.</text>
+  </g>
+</svg>
