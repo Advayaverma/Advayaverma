@@ -3,7 +3,7 @@
 Final-year Computer Science undergraduate at VIT-AP, focused on **AI/ML**, **backend and frontend development**, and **data engineering**. Previously an AI Engineering Intern at IDM Valley, where I built LLM workflows and RAG pipelines.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/advaya-verma-b49249285)
-[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=vercel&logoColor=white)](https://advayaverma.runs-on.dev/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=netlify&logoColor=white)](https://advayaverma.runs-on.dev/)
 [![Resume](https://img.shields.io/badge/Resume-444444?style=flat-square&logo=readthedocs&logoColor=white)](https://advayaverma.runs-on.dev/Advaya_Verma_resume.pdf)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/advaya_verma/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:advaya2208@gmail.com)
